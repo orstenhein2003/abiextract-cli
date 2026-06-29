@@ -1,0 +1,9 @@
+[project]
+name = 'abiextract-cli'
+version = '0.1.0'
+description = 'Extract Ethereum ABI selectors and event topics from JSON files.'
+requires-python = '>=3.10'
+authors = [{ name = 'Filip Pawlak' }]
+
+[project.scripts]
+abiextract = 'abiextract:main'
